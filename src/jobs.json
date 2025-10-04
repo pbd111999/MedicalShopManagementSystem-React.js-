@@ -1,0 +1,477 @@
+{
+  "jobs": [
+    {
+      "id": "5",
+      "title": "Front-End Engineer(React & Redux)",
+      "type": "Full-Time",
+      "location": "Phenoix, AZ",
+      "description": "join our team as a Part-Time Front-End Developer in beautiful Pheonix, AZ. We are looking for a self0-motivated individual with a passion for creating engaging user experience with UI/UX design Principals and a strong attension to detail are highly desirable",
+      "salary": "$60k - $70K",
+      "company": {}
+    },
+    {
+      "id": "1",
+      "title": "Yash Desai",
+      "type": "Remote",
+      "location": "Pune",
+      "description": "abc",
+      "salary": "90k $100k",
+      "company": {
+        "name": "Islampur",
+        "description": "asdas",
+        "contactEmail": "yash@gmail.com",
+        "contactPhone": "9087563412"
+      }
+    }
+  ],
+  "clients": [
+    {
+      "clientId": "1",
+      "ClientName": "Mahesh Patil",
+      "Address": "Akurdi Pune 411-035",
+      "Email": "Mahesh@gmail.com",
+      "MobileNo": "7058460063",
+      "Description": "Thank You",
+      "id": "1"
+    },
+    {
+      "clientId": "3631",
+      "ClientName": "Anil Sharma",
+      "Address": "Bandra Mumbai 400-050",
+      "Email": "Anil123@gmail.com",
+      "MobileNo": "9078545766",
+      "Description": "Thank You",
+      "id": "3631"
+    },
+    {
+      "clientId": "9b3d",
+      "ClientName": "Rahul Patil",
+      "Address": "Wakad pune 411-057",
+      "Email": "Rahul@gmail.com",
+      "MobileNo": "1234567890",
+      "Description": "Thank You",
+      "id": "9b3d"
+    }
+  ],
+  "company": [
+    {
+      "companyId": "1",
+      "CompanyName": "Helixey",
+      "Address": "Pune ",
+      "ContactPerson": "Radha Medical Islampur",
+      "MobileNo": "555-555-5555",
+      "Description": "Helix handles sample collection, DNA sequencing, and secure data storage and partners develop on-demand products.",
+      "id": "1"
+    },
+    {
+      "companyId": "867f",
+      "CompanyName": "Blue Heal",
+      "Address": "Mumbai",
+      "ContactPerson": "Mahalaxmi Medical Islampur",
+      "MobileNo": "7058460063",
+      "Description": "The company provides equipment in the imaging diagnostic medicine segment and also in the in-vitro diagnostics segment along with technical assistance, and rental of imaging devices, enabling healthcare professionals to improve treatments provided to patients.",
+      "id": "867f"
+    },
+    {
+      "companyId": "ccc2",
+      "CompanyName": "Lab Test 2",
+      "Address": "Pune ",
+      "ContactPerson": "Radha Medical",
+      "MobileNo": "7058460063",
+      "Description": "The company provides equipment in the imaging diagnostic medicine segment and also in the in-vitro diagnostics segment along with technical assistance, and rental of imaging devices, enabling healthcare professionals to improve treatments provided to patients.",
+      "id": "ccc2"
+    }
+  ],
+  "products": [
+    {
+      "productId": "1",
+      "ProductName": "Antiseptic",
+      "ProductDetail": "calcium hydrate, calcium dihydroxide ,hydrated lime",
+      "Quantity": 80,
+      "ProductPrice": "50",
+      "CompanyName": "Cipla",
+      "ExpireDate": "20/12/2024",
+      "Location": ". Wakad pune 411-057",
+      "id": "1"
+    },
+    {
+      "productId": "f56e",
+      "ProductName": "Aloe Vera",
+      "ProductDetail": "Calories-10 ,Calcium-74 milligrams ,Sodium-60 mg",
+      "Quantity": 100,
+      "ProductPrice": "49",
+      "CompanyName": "Ajanta pharma",
+      "ExpireDate": "14/11/2024",
+      "Location": "Bandra Mumbai 400-050",
+      "id": "f56e"
+    },
+    {
+      "productId": "6970",
+      "ProductName": "Maxisoft Sunscreen, 50 ml",
+      "ProductDetail": "Mint Extract, Aloe Vera Extract, Orange Fruit Extract",
+      "Location": "Akurdi Pune 411-035",
+      "ExpireDate": "25/1/2025",
+      "CompanyName": "Alkem Laboratories",
+      "ProductPrice": "213",
+      "Quantity": "80",
+      "id": "6970"
+    },
+    {
+      "productId": "d27f",
+      "ProductName": "Himalaya Face Wash 100 ml",
+      "ProductDetail": "Neem , Aloe vera",
+      "Location": "Nashik 422-401",
+      "ExpireDate": "9/5/2025",
+      "CompanyName": "Cipla",
+      "ProductPrice": "135",
+      "Quantity": "100",
+      "id": "d27f"
+    },
+    {
+      "productId": "d01c",
+      "ProductName": "Amrutanjan Balm ,8 ml",
+      "ProductDetail": "Calendula Officinalis , Camphora , Mentha Piperita",
+      "Location": "Amrutanjan Health Care Limited Pune 411-001",
+      "ExpireDate": "22/3/2025",
+      "CompanyName": "Cipla",
+      "ProductPrice": "44",
+      "Quantity": "200",
+      "id": "d01c"
+    },
+    {
+      "productId": "3960",
+      "ProductName": "Vicks Baby Rub, 25 ml",
+      "ProductDetail": "Aloe Vera , Coconut Oil , Lavender",
+      "Location": "Andheri (E), Mumbai - 400099",
+      "ExpireDate": "16/5/2025",
+      "CompanyName": "Ajanta pharma",
+      "ProductPrice": "98",
+      "Quantity": "150",
+      "id": "3960"
+    },
+    {
+      "productId": "b756",
+      "ProductName": "Amrutanjan Balm ,8 ml",
+      "ProductDetail": "Mint Extract, Aloe Vera Extract, Orange Fruit Extract",
+      "Quantity": 170,
+      "ProductPrice": "49",
+      "CompanyName": "Lab Test",
+      "ExpireDate": "15/5/2025",
+      "Location": "Mumbai",
+      "id": "b756"
+    }
+  ],
+  "customerdetails": [
+    {
+      "id": "1",
+      "CustomerName": "Yash Desai",
+      "Address": "At/Post Kalamwadi",
+      "Email": "yash@gmail.com",
+      "MobileNo": "555-555-5555"
+    },
+    {
+      "customerId": "f49f",
+      "CustomerName": "Prathamesh Desai",
+      "Address": "Urun-Islampur",
+      "Email": "Prathamesh@gmail.com",
+      "MobileNo": "9034567890",
+      "id": "f49f"
+    },
+    {
+      "id": "fb77",
+      "CustomerName": "raj Khambe",
+      "Address": "Urun-Islampur",
+      "Email": "Raj@gmail.com",
+      "MobileNo": "8484005766"
+    },
+    {
+      "id": "26d7",
+      "CustomerName": "Raj Desai",
+      "Address": "At/Post Tambve ",
+      "Email": "RajDesai@gmail.com",
+      "MobileNo": "9034567890"
+    }
+  ],
+  "supplierdetails": [
+    {
+      "supplierId": "1",
+      "SupplierName": "Yash Desai ",
+      "Address": "At/Post Kalamwadi ",
+      "Email": "yash111999@gmail.com",
+      "MobileNo": "555-555-5555",
+      "id": "1"
+    },
+    {
+      "supplierId": "3672",
+      "SupplierName": "Prathamesh Desai ",
+      "Address": "At/Post Kalamwadi",
+      "Email": "Prathamesh@gmail.com",
+      "MobileNo": "7058460063",
+      "id": "3672"
+    }
+  ],
+  "customerbill": [
+    {
+      "id": "418",
+      "CustomerName": "raj Khambe",
+      "SalesDate": "2024-10-15T18:30:00.000Z",
+      "CurrentQuantity": "",
+      "TotalAmount": 2670,
+      "GST": 320.4,
+      "CGST": 160.2,
+      "SGST": 160.2,
+      "GSTAmount": 640.8,
+      "SubTotal": 3310.8,
+      "PaymentMode": "Cash",
+      "rowData": [
+        {
+          "id": 1,
+          "ProductName": "Antiseptic",
+          "Quantity": "12",
+          "CurrentQuantity": "",
+          "price": "45",
+          "Total": 540
+        },
+        {
+          "id": 2,
+          "ProductName": "Maxisoft Sunscreen, 50 ml",
+          "Quantity": "10",
+          "CurrentQuantity": "",
+          "price": "213",
+          "Total": 2130
+        }
+      ]
+    },
+    {
+      "id": "419",
+      "CustomerName": "Yash Desai",
+      "SalesDate": "2024-10-02T18:30:00.000Z",
+      "CurrentQuantity": "",
+      "TotalAmount": 2850,
+      "GST": 342,
+      "CGST": 171,
+      "SGST": 171,
+      "GSTAmount": 684,
+      "SubTotal": 3534,
+      "PaymentMode": "Cash",
+      "rowData": [
+        {
+          "id": 1,
+          "ProductName": "Aloe Vera",
+          "Quantity": "12",
+          "CurrentQuantity": "",
+          "price": "125",
+          "Total": 1500
+        },
+        {
+          "id": 2,
+          "ProductName": "Himalaya Face Wash 100 ml",
+          "Quantity": "10",
+          "CurrentQuantity": "",
+          "price": "135",
+          "Total": 1350
+        }
+      ]
+    },
+    {
+      "id": "420",
+      "CustomerName": "Prathamesh Desai",
+      "SalesDate": "2024-10-15T18:30:00.000Z",
+      "CurrentQuantity": "",
+      "TotalAmount": 5885,
+      "GST": 706.2,
+      "CGST": 353.1,
+      "SGST": 353.1,
+      "GSTAmount": 1412.4,
+      "SubTotal": 7297.4,
+      "PaymentMode": "G-Pay",
+      "rowData": [
+        {
+          "id": 1,
+          "ProductName": "Vicks Baby Rub, 25 ml",
+          "Quantity": "12",
+          "CurrentQuantity": "",
+          "price": "98",
+          "Total": 1176
+        },
+        {
+          "id": 2,
+          "ProductName": "Aloe Vera",
+          "Quantity": "19",
+          "CurrentQuantity": "",
+          "price": "125",
+          "Total": 2375
+        },
+        {
+          "id": 3,
+          "ProductName": "Vicks Baby Rub, 25 ml",
+          "Quantity": "17",
+          "CurrentQuantity": "",
+          "price": "98",
+          "Total": 1666
+        },
+        {
+          "id": 4,
+          "ProductName": "Himalaya Face Wash 100 ml",
+          "Quantity": "1",
+          "CurrentQuantity": "",
+          "price": "135",
+          "Total": 135
+        },
+        {
+          "id": 5,
+          "ProductName": "Amrutanjan Balm ,8 ml",
+          "Quantity": "11",
+          "CurrentQuantity": "",
+          "price": "44",
+          "Total": 484
+        },
+        {
+          "id": 6,
+          "ProductName": "Amrutanjan Balm ,8 ml",
+          "Quantity": "1",
+          "CurrentQuantity": "",
+          "price": "49",
+          "Total": 49
+        }
+      ]
+    },
+    {
+      "id": "422",
+      "CustomerName": "Prathamesh Desai",
+      "SalesDate": "2024-10-17T18:30:00.000Z",
+      "TotalAmount": 6460,
+      "GST": 775.2,
+      "CGST": 387.6,
+      "SGST": 387.6,
+      "GSTAmount": 1550.4,
+      "SubTotal": 8010.4,
+      "PaymentMode": "G-Pay",
+      "rowData": [
+        {
+          "id": 1,
+          "ProductName": "Maxisoft Sunscreen, 50 ml",
+          "Quantity": "20",
+          "CurrentQuantity": "",
+          "price": "213",
+          "Total": 4260
+        },
+        {
+          "id": 2,
+          "ProductName": "Amrutanjan Balm ,8 ml",
+          "Quantity": "50",
+          "CurrentQuantity": "",
+          "price": "44",
+          "Total": 2200
+        }
+      ]
+    },
+    {
+      "id": "423",
+      "CustomerName": "Prathamesh Desai",
+      "SalesDate": "2024-10-07T18:30:00.000Z",
+      "TotalAmount": 26730,
+      "GST": 3207.6,
+      "CGST": 1603.8,
+      "SGST": 1603.8,
+      "GSTAmount": 6415.2,
+      "SubTotal": 33145.2,
+      "PaymentMode": "Cash",
+      "rowData": [
+        {
+          "id": 2,
+          "ProductName": "Himalaya Face Wash 100 ml",
+          "Quantity": "99",
+          "CurrentQuantity": "",
+          "price": "135",
+          "Total": 13365
+        },
+        {
+          "id": 2,
+          "ProductName": "Vicks Baby Rub, 25 ml",
+          "Quantity": "99",
+          "CurrentQuantity": "",
+          "price": "98",
+          "Total": 13365
+        }
+      ]
+    },
+    {
+      "id": "424",
+      "CustomerName": "Prathamesh Desai",
+      "SalesDate": "25/11/2024",
+      "TotalAmount": 11090,
+      "GST": 1330.8,
+      "CGST": 665.4,
+      "SGST": 665.4,
+      "GSTAmount": 2661.6,
+      "SubTotal": 13751.6,
+      "PaymentMode": "Cash",
+      "rowData": [
+        {
+          "id": 1,
+          "ProductName": "Amrutanjan Balm ,8 ml",
+          "Quantity": "10",
+          "price": "44",
+          "Total": 440
+        },
+        {
+          "id": 2,
+          "ProductName": "Maxisoft Sunscreen, 50 ml",
+          "Quantity": "50",
+          "price": "213",
+          "Total": 10650
+        }
+      ]
+    },
+    {
+      "id": "428",
+      "CustomerName": "Prathamesh Desai",
+      "SalesDate": "26/11/2024",
+      "TotalAmount": 490,
+      "GST": 58.8,
+      "CGST": 29.4,
+      "SGST": 29.4,
+      "GSTAmount": 117.6,
+      "SubTotal": 607.6,
+      "PaymentMode": "G-Pay",
+      "rowData": [
+        {
+          "id": 1,
+          "ProductName": "Amrutanjan Balm ,8 ml",
+          "Quantity": "10",
+          "price": "49",
+          "Total": 490
+        }
+      ]
+    },
+    {
+      "id": "429",
+      "CustomerName": "Yash Desai",
+      "SalesDate": "26/11/2024",
+      "TotalAmount": 990,
+      "GST": 118.8,
+      "CGST": 59.4,
+      "SGST": 59.4,
+      "GSTAmount": 237.6,
+      "SubTotal": 1227.6,
+      "PaymentMode": "Cash",
+      "rowData": [
+        {
+          "id": 1,
+          "ProductName": "Antiseptic",
+          "Quantity": "10",
+          "price": "50",
+          "Total": 500
+        },
+        {
+          "id": 2,
+          "ProductName": "Aloe Vera",
+          "Quantity": "10",
+          "price": "49",
+          "Total": 490
+        }
+      ]
+    }
+  ]
+}

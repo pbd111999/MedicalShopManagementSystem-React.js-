@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.DDText{
+    width: 32%;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+    border-width: 1px;
+    border-radius: 0.25rem;
+    margin-right: 1rem;
+}
+.MMText{
+    width: 32%;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+    border-width: 1px;
+    border-radius: 0.25rem;
+    margin-right: 1rem;
+    
+}
+.YYYYText{
+    width: 30%;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+    border-width: 1px;
+    border-radius: 0.25rem;    
+}
+.BackGround{
+
+    width: 100%;
+  height: 590px;
+  margin-left: 50px;
+ 
+    max-width: 450px;
+    font-size: 12px;
+    width: 100%;
+    margin: 0;
+  
+  min-width: 992px; 
+        font-size: 16px;
+        width: 80%;
+        margin: auto;
+
+   min-width: 668px; 
+   max-width: 450px;
+            font-size: 14px;
+            width: 90%;
+            margin: auto;
+}
+.ClientDiv{
+    width: 400px;
+    margin-left: 100px;
+}
+.Create{
+    margin-top: -44px;
+  
+}
+.CreateProduct{
+    margin-top: -15px;
+}
+.Heading{
+    margin-left: 80px;
+}
+.HeadingSupplier{
+    margin-left: 50px;
+}
+/* width */
+::-webkit-scrollbar {
+    width: '10px';
+  }
+  
+  /* Track */
+  ::-webkit-scrollbar-track {
+    background: #f1f1f1; 
+  }
+   
+  /* Handle */
+  ::-webkit-scrollbar-thumb {
+    background: #888; 
+  }
+  
+  /* Handle on hover */
+  ::-webkit-scrollbar-thumb:hover {
+    background: #555; 
+  }
+ 
